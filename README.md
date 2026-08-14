@@ -1,7 +1,7 @@
 # SE4050 – Deep Learning: Lab Sheet 4
 ## Autonomous Driving: Car Detection with YOLOv8
 
-**Student Registration Number:** [YOUR REG NUMBER HERE]
+**Student Registration Number:** [IT22344038]
 
 ---
 
@@ -64,5 +64,4 @@ This lab explores object detection using a pretrained **YOLOv8** model (Ultralyt
 - [ ] Notebook runs end-to-end without errors (`Runtime → Run all`)
 - [ ] Report (`.docx`) includes all required screenshots and written observations
 - [ ] New traffic image included
-- [ ] Registration number filled in on report and this README
-- [ ] Final zip named as registration number, submitted to CourseWeb before the deadline
+
